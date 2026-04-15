@@ -1,0 +1,58 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+*.egg-info/
+*.egg
+dist/
+build/
+.eggs/
+
+# Virtual environments
+venv/
+.venv/
+env/
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Secrets and certs
+.env
+.env.*
+*.crt
+*.key
+*.pem
+
+# Databases
+*.db
+
+# Local workspace
+workspace/
+memory/
+
+# Claude Code
+.claude/
+
+# Aider
+.aider.*
+
+# OpenCode
+.opencode/
+
+# Macbot (separate project, not part of OSS release)
+macbot.py
+macbot_tools.py
+MACBOT_SPEC.md
+pressroom.db
+
+# Hooks (ship-specific)
+hooks/
